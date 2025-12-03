@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PersonalAccountingAPI", "PersonalAccountingAPI\PersonalAccountingAPI.csproj", "{58245AC3-6E43-4C40-A915-9C8C54239B86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58245AC3-6E43-4C40-A915-9C8C54239B86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58245AC3-6E43-4C40-A915-9C8C54239B86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58245AC3-6E43-4C40-A915-9C8C54239B86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58245AC3-6E43-4C40-A915-9C8C54239B86}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
