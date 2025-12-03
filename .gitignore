@@ -13,6 +13,8 @@ obj
 *.db
 *.mdf
 *.idf
+appsetting.Development.json
+appsetting.Local.json
 /publish/
 /out/
 Properties.launchSetting.json
